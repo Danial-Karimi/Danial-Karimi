@@ -6,7 +6,7 @@
 class DanialKarimi:
     def __init__(self):
         self.name = "Danial Karimi"
-        self.role = "AI Engineer | Computer Engineer"
+        self.role = "AI Engineer | Software Engineer"
         self.focus = [
             "Artificial Intelligence",
             "Machine Learning",
