@@ -20,7 +20,7 @@ class DanialKarimi:
 ```
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,linux,git,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=python,linux,git,docker,tensorflow,pytorch,vscode" />
 </p>
 
 ## 👨‍💻 About Me
